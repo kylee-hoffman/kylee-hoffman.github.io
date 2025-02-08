@@ -1,5 +1,3 @@
-<a href="/projects.html">Projects</a>
-
 <img src="Kylee_hoffman_headshot.jpeg" alt="headshot" width="300"/>
 
 # Welcome!
