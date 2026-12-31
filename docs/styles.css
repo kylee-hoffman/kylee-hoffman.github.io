@@ -1,43 +1,44 @@
-/* css styles */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&display=swap');
 
-/* Change entire page background */
-body {
-  background-color: #fcfbf9 !important; /* Replace with your preferred color */
+:root {
+  --ink: #2b2b2b; --plum: #2d1c4f; --purple: #5b2bbf; --muted: #625a70; --rule: #e2dfe7;
+  --font: "Libre Franklin", Arial, sans-serif;
 }
 
-/* Ensure main content container matches seamlessly */
-#quarto-content {
-  background-color: transparent;
+/* Page */
+body { background-color: #fff !important; color: var(--ink); font-family: var(--font); line-height: 1.65; }
+#quarto-content { background-color: transparent; }
+h1, h2, h3, h4, .title, .navbar-brand {
+  font-family: var(--font) !important;
+  font-weight: 600 !important;
+  color: var(--plum) !important;
 }
+h4 { font-size: 1.35rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--rule); }
+main a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.about-image { border-radius: 6px !important; }
 
-/* Change main document/page subtitle color */
-.subtitle,
-header.quarto-title-block .subtitle {
-  color: #736985 !important; /* Replace with your desired color */
-}
+/* Name block */
+.subtitle, header.quarto-title-block .subtitle { color: var(--muted) !important; font-size: 1.05rem; line-height: 1.6; }
+.contact { display: inline-block; margin-top: 10px; color: var(--muted); }
+.cv-link { text-decoration: none; }
+.cv-link i { padding-left: 8px; }
+.copy-email { border: 0; background: none; cursor: pointer; color: inherit; padding-left: 8px; }
+.cv-link:hover, .cv-link:focus-visible,
+.copy-email:hover, .copy-email:focus-visible { color: var(--purple) !important; }
 
-/* Navbar Title / Brand Color */
-.navbar-brand {
-  color: #2d1c4f !important; /* Default color */
-}
-
-/* Navbar Link Text Color */
+/* Navbar */
+.navbar { background-color: #f5f4f7 !important; border-bottom: 1px solid var(--rule); }
+.navbar .navbar-container { max-width: 1000px; margin-left: auto; margin-right: auto; }
+.navbar-nav { align-items: center; }
+.navbar-brand, .navbar-nav .nav-link { color: var(--plum) !important; }
+.navbar-brand:hover, .navbar-brand:focus,
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active { color: var(--purple) !important; }
 .navbar-nav .nav-link {
-  color: #2d1c4f !important; /* Default link color */
+  display: block;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 2px 8px !important;
+  margin: 0;
+  line-height: 1.4;
 }
-
-/* Navbar Title Hover Color */
-.navbar-brand:hover,
-.navbar-brand:focus {
-  color: #712ff5 !important; /* Color when hovered over */
-}
-
-/* Navbar Link Hover Color */
-.navbar-nav .nav-link:hover {
-  color: #712ff5 !important; /* Color when hovered */
-}
-
-/* Active Page Link Color (the page the visitor is currently on) */
-.navbar-nav .nav-link.active {
-  color: #712ff5 !important; 
-}
+.navbar-nav .nav-link[href$="CV.pdf"] { border-color: currentColor; margin-right: 8px; }

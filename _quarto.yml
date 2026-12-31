@@ -10,11 +10,9 @@ website:
     right:
       - text: CV
         href: CV.pdf
-      - text: Email
-        href: mailto:khoffman@berkeley.edu  
-      - text: Github
+      - icon: github
         href: https://github.com/kylee-hoffman
-      - text: LinkedIn
+      - icon: linkedin
         href: https://www.linkedin.com/in/kylee-hoffman
 
 format:
@@ -22,11 +20,22 @@ format:
     theme:
       - minty
       - brand
+    grid:
+      body-width: 1000px
     css: styles.css
-    link-external-icon: false       
-    link-external-newwindow: true   
-    fontcolor: "#2b2b2b"      # Main text color
-    linkcolor: "#712ff5"      # Hyperlink color
-
-
-
+    link-external-icon: false
+    link-external-newwindow: true
+    fontcolor: "#2b2b2b"
+    linkcolor: "#5b2bbf"
+    include-in-header:
+      text: |
+        <script>
+        function copyEmail(btn) {
+          const email = btn.previousElementSibling.innerText;
+          navigator.clipboard.writeText(email).then(() => {
+            const icon = btn.querySelector("i");
+            icon.classList.replace("bi-copy", "bi-check2");
+            setTimeout(() => icon.classList.replace("bi-check2", "bi-copy"), 1500);
+          });
+        }
+        </script>
