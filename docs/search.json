@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Kylee Hoffman",
+    "section": "",
+    "text": "Hello!\nI am a PhD student in Sociology and Demography at the University of California, Berkeley.\nMy research examines how individual-level dynamics shape population health and mortality disparities. In one line of work, I investigate how immuno-dynamics influence broader patterns in infectious disease mortality, including how childhood immune imprinting shapes cohort trends in influenza mortality, and how measles-induced “immune amnesia” contributes to overall infectious disease mortality. In another line of work, I ask how air pollution exposure differentials are maintained by individual residential mobility trajectories.\nMy work has been published in Science Advances and presented at conferences such as the Population Association of America Annual Meetings and Epidemics. At Berkeley, I am a fellow for the Center for Emerging and Neglected Diseases, a Computational Social Science fellow, and a Mentored Research Award recipient. I earned my MA in Demography and MA in Sociology from UC Berkeley and my BA in Geography and Data Science from the University of Washington."
+  }
+]

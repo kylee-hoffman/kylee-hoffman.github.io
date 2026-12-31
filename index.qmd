@@ -1,0 +1,26 @@
+---
+title: "Kylee Hoffman"
+subtitle: "Department of Demography <br> University of California, Berkeley"
+about:
+  template: trestles
+  image: headshot.jpeg
+  links:
+    - text: CV
+      href: CV.pdf
+    - text: Email
+      href: mailto:khoffman@berkeley.edu
+    - icon: github
+      text: Github
+      href: https://github.com/kylee-hoffman
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/kylee-hoffman
+---
+
+#### **Hello!**
+
+I am a PhD student in Sociology and Demography at the University of California, Berkeley.
+
+My research examines how individual-level dynamics shape population health and mortality disparities. In one line of work, I investigate how immuno-dynamics influence broader patterns in infectious disease mortality, including how childhood immune imprinting shapes cohort trends in influenza mortality, and how measles-induced “immune amnesia” contributes to overall infectious disease mortality. In another line of work, I ask how air pollution exposure differentials are maintained by individual residential mobility trajectories.
+
+My work has been published in Science Advances and presented at conferences such as the Population Association of America Annual Meetings and Epidemics. At Berkeley, I am a fellow for the Center for Emerging and Neglected Diseases, a Computational Social Science fellow, and a Mentored Research Award recipient. I earned my MA in Demography and MA in Sociology from UC Berkeley and my BA in Geography and Data Science from the University of Washington.

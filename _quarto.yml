@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Kylee Hoffman"
+  navbar:
+    background: "#e6e4e1"
+    search: false
+    right:
+      - text: CV
+        href: CV.pdf
+      - text: Email
+        href: mailto:khoffman@berkeley.edu  
+      - text: Github
+        href: https://github.com/kylee-hoffman
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/kylee-hoffman
+
+format:
+  html:
+    theme:
+      - minty
+      - brand
+    css: styles.css
+    link-external-icon: false       
+    link-external-newwindow: true   
+    fontcolor: "#2b2b2b"      # Main text color
+    linkcolor: "#712ff5"      # Hyperlink color
+
+
+
